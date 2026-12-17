@@ -1,0 +1,106 @@
+*{
+margin: 0; 
+padding: 0; 
+box-sizing: border-box;
+font-family: "Arimo", sans-serif; 
+}
+
+body {
+  background-color: lightgray;
+}
+
+header{
+  background-color: rgb(46, 41, 74);
+}
+
+header div{
+  display: flex; 
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  padding: 0.5em;
+}
+
+#headerName{
+  width: 20%;
+  padding: 0.25em; 
+  justify-content: center;
+  color: white; 
+}
+
+#headerOptions{
+  width: 80%;
+  display: flex; 
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-evenly;
+}
+
+#headerOptions h4{
+  padding: 0.25em;
+  color: white; 
+}
+
+.clipImage{
+  object-fit: cover;
+}
+
+.clipShape{
+  overflow: hidden;
+}
+
+#backgroundImage{
+  padding: 1em;
+  background-image: url('./assets/img/testbackground.jpg');
+  background-size: cover; 
+  background-position: center center;
+  background-repeat: no-repeat; 
+}
+
+#imageIntro{
+  display: flex; 
+  flex-direction: row; 
+  flex-wrap: nowrap;
+  align-items: flex-end;
+  justify-content: center;
+  color: white; 
+}
+
+#headshotImage{
+  width: 200px; 
+  height: 200px;
+  border-radius: 50%;
+  margin: 0.5em; 
+  flex-shrink: 0;
+  border: 2px solid white; 
+}
+
+#headshotImage img{
+  width: 200px; 
+  height: auto;
+}
+
+#intro{
+ margin: 0.5em;
+ width: 50%; 
+ height: 100%; 
+ padding: 1em; 
+ display: flex; 
+ flex-direction: column;
+ flex-wrap: nowrap;
+}
+
+#intro h2{
+  padding: 0.25em;
+}
+
+.portfolioSection h2{
+  padding: 0.5em; 
+}
+
+.entryContainer { 
+  display: flex; 
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
