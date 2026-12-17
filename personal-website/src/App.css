@@ -5,12 +5,18 @@ box-sizing: border-box;
 font-family: "Arimo", sans-serif; 
 }
 
+hr{
+  color: white;
+  border: 1px solid white; 
+  width: 40%; 
+}
+
 body {
-  background-color: lightgray;
+  background-color: rgb(213, 232, 255);
 }
 
 header{
-  background-color: rgb(46, 41, 74);
+  background-color: rgb(16, 24, 67);
 }
 
 header div{
@@ -29,7 +35,7 @@ header div{
 }
 
 #headerOptions{
-  width: 80%;
+  width: 100%;
   display: flex; 
   flex-direction: row;
   flex-wrap: nowrap;
@@ -51,51 +57,47 @@ header div{
 
 #backgroundImage{
   padding: 1em;
-  background-image: url('./assets/img/testbackground.jpg');
+  background-image: url('./assets/img/backgroundTokyo.JPG');
   background-size: cover; 
   background-position: center center;
   background-repeat: no-repeat; 
 }
 
-#imageIntro{
+#intro{
   display: flex; 
-  flex-direction: row; 
+  flex-direction: column; 
   flex-wrap: nowrap;
   align-items: flex-end;
   justify-content: center;
   color: white; 
+  font-size: 36px; 
 }
 
-#headshotImage{
-  width: 200px; 
-  height: 200px;
-  border-radius: 50%;
-  margin: 0.5em; 
-  flex-shrink: 0;
-  border: 2px solid white; 
+
+.aboutContainer{
+  display: flex; 
+  flex-direction: row;
+  margin-left: 5%;
+  margin-right: 5%; 
+  margin-bottom: 2.5%; 
+  justify-content: center;
 }
 
-#headshotImage img{
-  width: 200px; 
-  height: auto;
+.aboutContainer img{
+  width: 300px; 
+  border: 1px solid darkblue;
+}
+#bioContents{
+  padding: 0.5em; 
 }
 
-#intro{
- margin: 0.5em;
- width: 50%; 
- height: 100%; 
- padding: 1em; 
- display: flex; 
- flex-direction: column;
- flex-wrap: nowrap;
-}
-
-#intro h2{
-  padding: 0.25em;
+#bioContents h3, p{
+  padding: 0.5em; 
 }
 
 .portfolioSection h2{
   padding: 0.5em; 
+  font-size: 36px; 
 }
 
 .portfolioSection{
@@ -108,6 +110,8 @@ header div{
   justify-content: center;
   margin-left: 5%;
   margin-right: 5%; 
+  margin-top: 5%; 
+  margin-bottom: 5%; 
 }
 
 .projectSection h3{
@@ -125,4 +129,9 @@ header div{
   flex-direction: row;
   justify-content: center;
   align-items: center;
+}
+
+#StarDOOM {
+  display: flex; 
+  flex-direction: column;
 }
