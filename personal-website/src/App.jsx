@@ -40,27 +40,33 @@ function App() {
       <div className="sectionContainer">
         <div id="secGameDevelopment" className="portfolioSection">
           <h2>Game Development Projects</h2>
-          <Carousel autoplay={true} interal={4000}>
-            <img
-              src={imgArcadeMain}
-              alt="Crane Arcade Game Main Screen"
-            />
+          <div className="projectSection" id="PixelArcade">
+            <Carousel autoplay={true} interal={4000} containerWidth={30}>
+              <img
+                src={imgArcadeMain}
+                alt="Crane Arcade Game Main Screen"
+              />
 
-            <img
-              src={imgArcadePond}
-              alt="Crane Arcade Game Pond Level"
-            />
+              <img
+                src={imgArcadePond}
+                alt="Crane Arcade Game Pond Level"
+              />
 
-            <img
-              src={imgArcadePrize}
-              alt="Crane Arcade Game Prize Scren"
-            />
+              <img
+                src={imgArcadePrize}
+                alt="Crane Arcade Game Prize Scren"
+              />
 
-            <img
-              src={imgArcadeSpace}
-              alt="Crane Arcade Game Space Level"
-            />
-          </Carousel>
+              <img
+                src={imgArcadeSpace}
+                alt="Crane Arcade Game Space Level"
+              />
+            </Carousel>
+            <div className="projectInfo">
+              <h3>Pixel Arcade</h3>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cumque, similique reprehenderit praesentium ad commodi rem eum quae. Minima porro repudiandae in eos error perspiciatis temporibus perferendis doloremque quisquam velit sit nam culpa excepturi, cum iste itaque iusto voluptas possimus quos quasi quibusdam placeat assumenda earum illum! Mollitia voluptatum porro deleniti!</p>
+            </div>
+          </div>
         </div>
         <div id="secWeb" className="portfolioSection">
           <h2>Web Development Projects</h2>

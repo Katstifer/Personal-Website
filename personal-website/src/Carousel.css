@@ -1,65 +1,87 @@
-.carouselContainer { 
-    border: 1px solid red; 
-    position: relative;
-    width: 100%; 
+.carouselContainer {
+    max-width: 1000px;
+    margin: 0 auto;
     overflow: hidden;
-    border-radius: 8px; 
+    border-radius: 8px;
+    display: flex;
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
-.carouselSlideContainer { 
-    border: 1px solid blue; 
-    display: flex; 
-    transition: transform 0.4s ease-in-out; 
-    width: 100%; 
+.carouselSlideContainer {
+    display: flex;
+    transition: transform 0.4s ease-in-out;
 }
 
-.carouselSlide{
-    flex: 0 0 100%; 
-    width: 100%; 
-    box-sizing: border-box; 
+.carouselSlide {
+    flex: 0 0 100%;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-.carouselButton{
+.carouselSlide img {
+    max-width: 100%;
+    max-height: 400px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.carouselButtonContainer {
+    padding: 0.25em; 
+    margin: 0.25em; 
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 60%;
+}
+
+.carouselButton {
     background: rgba(0, 0, 0, 0.5);
-    color: white; 
-    border: none; 
-    padding: 10px 10px; 
-    border-radius: 50%; 
-    font-size: 18px; 
-    transition: background 0.2s; 
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 50%;
+    font-size: 18px;
+    transition: background 0.2s;
 }
 
-.carouselButton:hover{
+.carouselButton:hover {
     background: rgba(0, 0, 0, 0.8);
 }
 
-.carouselButton.prevButton{
-    left: 16px; 
+.carouselButton.prevButton {
+    left: 16px;
 }
 
-.carouselButton.nextButton{
-    right: 16px; 
+.carouselButton.nextButton {
+    right: 16px;
 }
 
-.carouselIndicator{
-    bottom: 16px; 
-    left: 50%; 
-    transform: translateX(-50%);
-    display:flex; 
-    gap:8px; 
-    z-index: 2;
+.carouselIndicator {
+    display: flex; 
+    flex-direction: row;
+    justify-content: space-evenly;
 }
 
-.carouselDot{
-    width: 10px; 
-    height: 10px; 
-    border-radius: 50%; 
-    border: none; 
-    background: rgba(255, 255, 255, 0.5); 
-    padding: 0; 
+.carouselDot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(0, 0, 0, 0.25);
+    padding: 0;
+    margin: 6px;
 }
 
-.carouselDot.active{
+.carouselDot.activeDot{
     transform: scale(1.25);
-    background: white; 
+    background: black;
 }
