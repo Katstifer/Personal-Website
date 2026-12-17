@@ -2,6 +2,13 @@ import './App.css'
 import imgHeadshot from './assets/img/skeletonShield.png'
 import imgBackground from './assets/img/testbackground.jpg'
 
+import imgArcadePond from './assets/img/PixelArcade_FrogPond.png'
+import imgArcadeMain from './assets/img/PixelArcade_Main.png'
+import imgArcadeSpace from './assets/img/PixelArcade_SpaceMain.png'
+import imgArcadePrize from './assets/img/PixelArcade_Prize.png'
+
+import { Carousel } from './Carousel';
+
 function App() {
 
   return (
@@ -21,8 +28,8 @@ function App() {
       </header>
       <div id="backgroundImage">
         <div id="imageIntro">
-          <div id="headshotImage" class="clipShape">
-            <img src={imgHeadshot} class="clipImage"></img>
+          <div id="headshotImage" className="clipShape">
+            <img src={imgHeadshot} className="clipImage"></img>
           </div>
           <div id="intro">
             <h2>About</h2>
@@ -30,19 +37,42 @@ function App() {
           </div>
         </div>
       </div>
-      <div id="secGameDevelopment" class="portfolioSection">
-        <h2>Game Development Projects</h2>
-      </div>
-      <div id="secWeb" class="portfolioSection">
-        <h2>Web Development Projects</h2>
-      </div>
-      <div id="secArt" class="portfolioSection">
-        <h2>Art and Graphics Projects</h2>
-      </div>
-      <div id="contact">
-        <h2>Contact Me</h2>
-        <div>
+      <div className="sectionContainer">
+        <div id="secGameDevelopment" className="portfolioSection">
+          <h2>Game Development Projects</h2>
+          <Carousel autoplay={true} interal={4000}>
+            <img
+              src={imgArcadeMain}
+              alt="Crane Arcade Game Main Screen"
+            />
 
+            <img
+              src={imgArcadePond}
+              alt="Crane Arcade Game Pond Level"
+            />
+
+            <img
+              src={imgArcadePrize}
+              alt="Crane Arcade Game Prize Scren"
+            />
+
+            <img
+              src={imgArcadeSpace}
+              alt="Crane Arcade Game Space Level"
+            />
+          </Carousel>
+        </div>
+        <div id="secWeb" className="portfolioSection">
+          <h2>Web Development Projects</h2>
+        </div>
+        <div id="secArt" className="portfolioSection">
+          <h2>Art and Graphics Projects</h2>
+        </div>
+        <div id="contact">
+          <h2>Contact Me</h2>
+          <div>
+
+          </div>
         </div>
       </div>
     </>

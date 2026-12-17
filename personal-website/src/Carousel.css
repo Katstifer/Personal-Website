@@ -1,0 +1,65 @@
+.carouselContainer { 
+    border: 1px solid red; 
+    position: relative;
+    width: 100%; 
+    overflow: hidden;
+    border-radius: 8px; 
+}
+
+.carouselSlideContainer { 
+    border: 1px solid blue; 
+    display: flex; 
+    transition: transform 0.4s ease-in-out; 
+    width: 100%; 
+}
+
+.carouselSlide{
+    flex: 0 0 100%; 
+    width: 100%; 
+    box-sizing: border-box; 
+}
+
+.carouselButton{
+    background: rgba(0, 0, 0, 0.5);
+    color: white; 
+    border: none; 
+    padding: 10px 10px; 
+    border-radius: 50%; 
+    font-size: 18px; 
+    transition: background 0.2s; 
+}
+
+.carouselButton:hover{
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.carouselButton.prevButton{
+    left: 16px; 
+}
+
+.carouselButton.nextButton{
+    right: 16px; 
+}
+
+.carouselIndicator{
+    bottom: 16px; 
+    left: 50%; 
+    transform: translateX(-50%);
+    display:flex; 
+    gap:8px; 
+    z-index: 2;
+}
+
+.carouselDot{
+    width: 10px; 
+    height: 10px; 
+    border-radius: 50%; 
+    border: none; 
+    background: rgba(255, 255, 255, 0.5); 
+    padding: 0; 
+}
+
+.carouselDot.active{
+    transform: scale(1.25);
+    background: white; 
+}
